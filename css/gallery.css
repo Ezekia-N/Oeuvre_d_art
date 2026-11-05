@@ -30,33 +30,31 @@ main
         border-radius: 10px;
         padding: 20px 20px 40px 20px;
         position: relative;
+        animation: gallery 0.5s ease-in-out;
 
         img 
         {
             width: 250px;
             height: 250px;
             border-radius: 10px;
-            align-self: center;
-            transition: transform 0.3s ease, width 0.3s ease; 
+            align-self: center;    
         }
 
-        #plein-ecran
+        .plein-ecran
         {
             display: none;
         }
 
-        #plein-ecran:checked + label img
+        .plein-ecran:checked + label img
         {
             position: fixed;
-            top: 50%;
-            left: 50%;  
-            transform: translate(-50%, -45%);
+            top: 80px;
+            left: 0;  
             width: 100%;                      
-            height: auto;                
-            max-height: 80vh;              
-            object-fit: contain;             
-            z-index: 999;                  ; 
-            border-radius: 4px;               
+            height:    100%;                                       
+            z-index: 999;                  
+            border-radius: 4px;     
+            animation: full-screen 0.3s ease-in-out;              
         }
 
         h4
@@ -97,5 +95,33 @@ main
             cursor: pointer;
         }
 
+    }
+}
+
+@keyframes full-screen 
+{
+    from
+    {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to
+    {
+        transform: scale(1);   
+        opacity: 1;   
+    }
+}
+
+@keyframes gallery
+{
+    from
+    {
+        transform: translateY(2px);
+        opacity: 0;
+    }
+    to
+    {
+        transform: translateY(0);
+        opacity: 1;
     }
 }

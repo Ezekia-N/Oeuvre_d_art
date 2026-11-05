@@ -1,0 +1,16 @@
+footer
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background: hsl(240, 90%, 20%);
+    color: white;
+    position: relative;
+    width: 100%;
+    height: 30px;
+    bottom: 0;
+    right: 0;
+    z-index: 1;
+}
