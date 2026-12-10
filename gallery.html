@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="css/gallery.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/footer.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/script.js" defer></script>
     <title>Gallerie d'Art</title>
 </head>
 <body>
@@ -15,6 +16,12 @@
 
         </nav>
     </header>
+    <section class="panier" aria-label="Panier">
+        <h2>Panier</h2>
+        <button type="button" onclick="viderPanier()">Vider le panier</button>
+        <button type="button" onclick="payer()">Payer</button>
+        <p>Les détails du panier sont affichés dans la console du navigateur.</p>
+    </section>
     <main>
         <article>
             <input type="checkbox" id="american" class="plein-ecran">
@@ -24,17 +31,29 @@
 
             <h4>American Gothic (Wood)</h4>
             <p>un tableau de <strong>Grant Wood</strong> appartenant à la Friends of American Art Collection de l'Art Institute of Chicago.</p>
+
             <a href="American_gothic/American_gothic.html">Plus de détails</a>
+            <p class="prix">Prix : 200 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(200)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(200)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="guernica" class="plein-ecran">
             <label for="guernica">
                 <img src="images/guernica_picasso.jpg" alt="la guernica de picasso">
+            </label>
             <h4>Guernica</h4>
-                
+
             <p>une peinture de l'artiste espagnol <strong>Pablo Picasso</strong>, une de ses œuvres les plus célèbres et un des tableaux les plus connus au monde.</p>
             <a href="Guernica/Guernica.html">Plus de détails</a>
+            <p class="prix">Prix : 250 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(250)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(250)">Retirer</button>
+            </div>
         </article>
 
         <article>
@@ -45,16 +64,26 @@
             <h4>La Liberté guidant le peuple</h4>  
             <p>une huile sur toile d'<strong>Eugène Delacroix</strong> réalisée en 1830, inspirée de la révolution des Trois Glorieuses.</p>
             <a href="Liberte/Liberte.html">Plus de détails</a>
+            <p class="prix">Prix : 350 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(350)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(350)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="nuit" class="plein-ecran">
             <label for="nuit">
                 <img src="images/la_nuit_etoilee_1889.jpg" alt="La nuit étoilée 1889">
+            </label>
             <h4>La Nuit étoilée</h4>
-        </label>
             <p>une peinture de l'artiste peintre postimpressionniste néerlandais <strong>Vincent Van Gogh</strong>.</p>
             <a href="Nuit/Nuit.html">Plus de détails</a>
+            <p class="prix">Prix : 300 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(300)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(300)">Retirer</button>
+            </div>
         </article>        
 
         <article>
@@ -65,6 +94,11 @@
             <h4>Impression, soleil levant</h4>
             <p>un tableau de <strong>Claude Monet</strong> conservé au musée Marmottan à Paris.</p>
             <a href="Impression/Impression.html">Plus de détails</a>
+            <p class="prix">Prix : 180 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(180)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(180)">Retirer</button>
+            </div>
         </article>
     
         <article>
@@ -75,46 +109,71 @@
             <h4>La Cène (Léonard de Vinci)</h4>
             <p>une peinture murale à la détrempe de 460 × 880 cm, réalisée de 1495 à 1498 pour le réfectoire du couvent dominicain de Santa Maria delle Grazie à Milan.</p>
             <a href="Cene/Cene.html">Plus de détails</a>
+            <p class="prix">Prix : 450 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(450)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(450)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="cri" class="plein-ecran">
             <label for="cri">
                 <img src="images/le_cri.jpg" alt="Le cri">
+            </label>
             <h4>Le Cri</h4>
-        </label>
             <p>une œuvre expressionniste de l'artiste norvégien <strong>Edvard Munch</strong> dont il existe cinq versions (deux peintures, un pastel, un au crayon et une lithographie) réalisées entre 1893 et 1917.</p>
             <a href="Cri/Cri.html">Plus de détails</a>
+            <p class="prix">Prix : 220 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(220)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(220)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="joconde" class="plein-ecran">
             <label for="joconde">
                 <img src="images/la_joconde.jpg" alt="La joconde">
+            </label>
             <h4>La Joconde</h4>
-        </label>
             <p>un tableau de <strong>Léonard de Vinci</strong>, réalisé entre 1503 et 1506 ou entre 1513 et 1516</p>
             <a href="Joconde/joconde.html">Plus de détails</a>
+            <p class="prix">Prix : 275 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(275)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(275)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="penseur" class="plein-ecran">
             <label for="penseur">
                 <img src="images/le_penseur.jpg" alt="Le penseur">
+            </label>
             <h4>Le Penseur</h4>
-        </label>
             <p>Cette sculpture en bronze à patine d'un penseur est initialement créée à Paris en 1880, en tant qu'élément de La Porte de l'Enfer de Rodin, inspirée de la Divine Comédie du xive siècle, du poète penseur philosophe italien <strong>Dante Alighieri</strong>.</p>
             <a href="Penseur/Penseur.html">Plus de détails</a>
+            <p class="prix">Prix : 325 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(325)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(325)">Retirer</button>
+            </div>
         </article>
 
         <article>
             <input type="checkbox" id="radeau" class="plein-ecran">
             <label for="radeau">
                 <img src="images/le_radeau_de_la_meduse.jpg" alt="Le radeau de la meduse">
-            <h4>Le Radeau de la Médus
-            </label>e</h4>
+            </label>
+            <h4>Le Radeau de la Méduse</h4>
             <p> une peinture à l'huile sur toile, réalisée de 1818 à 1819 par le peintre et lithographe romantique français <strong>Théodore Géricault</strong> (1791-1824).</p>
             <a href="Radeau/Radeau.html">Plus de détails</a>
+            <p class="prix">Prix : 290 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(290)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(290)">Retirer</button>
+            </div>
         </article>
 
         <article>
@@ -125,6 +184,11 @@
             <h4>Van Gogh peignant des tournesols</h4>
             <p>un portrait de <strong>Vincent Van Gogh</strong> réalisé par Paul Gauguin en 1888.</p>
             <a href="Van/Van.html">Plus de détails</a>
+            <p class="prix">Prix : 150 €</p>
+            <div class="actions">
+                <button type="button" onclick="ajouterAuPanier(150)">Ajouter au panier</button>
+                <button type="button" onclick="retirerDuPanier(150)">Retirer</button>
+            </div>
         </article>
     </main>
     <footer>

@@ -32,12 +32,12 @@ main
         position: relative;
         animation: gallery 0.5s ease-in-out;
 
-        img 
+        img
         {
             width: 250px;
             height: 250px;
             border-radius: 10px;
-            align-self: center;    
+            align-self: center;
         }
 
         .plein-ecran
@@ -49,12 +49,12 @@ main
         {
             position: fixed;
             top: 80px;
-            left: 0;  
-            width: 100%;                      
-            height:    100%;                                       
-            z-index: 999;                  
-            border-radius: 4px;     
-            animation: full-screen 0.3s ease-in-out;              
+            left: 0;
+            width: 100%;
+            height:    100%;
+            z-index: 999;
+            border-radius: 4px;
+            animation: full-screen 0.3s ease-in-out;
         }
 
         h4
@@ -90,15 +90,22 @@ main
         a:hover
         {
             transition: ease-in 0.3s;
-            color: hsl(39, 100%, 40%); 
+            color: hsl(39, 100%, 40%);
             text-decoration: underline;
             cursor: pointer;
+        }
+
+        button
+        {
+            align-self: flex-start;
+            position: absolute;
+            bottom: 10px;
         }
 
     }
 }
 
-@keyframes full-screen 
+@keyframes full-screen
 {
     from
     {
@@ -107,8 +114,8 @@ main
     }
     to
     {
-        transform: scale(1);   
-        opacity: 1;   
+        transform: scale(1);
+        opacity: 1;
     }
 }
 
@@ -124,4 +131,55 @@ main
         transform: translateY(0);
         opacity: 1;
     }
+}
+
+/* Présentation du panier et des deux actions de chaque œuvre. */
+.panier
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 75px;
+    padding: 20px 100px 0;
+    background: hsl(0, 0%, 90%);
+}
+
+.panier h2
+{
+    margin-right: auto;
+    color: hsl(240, 90%, 20%);
+}
+
+.panier p
+{
+    flex-basis: 100%;
+    margin-bottom: 0;
+}
+
+main article > a
+{
+    position: static;
+    align-self: flex-start;
+}
+
+main article > .prix
+{
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+main article > .actions
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+main article > .actions button
+{
+    position: static;
+    padding: 6px 10px;
+    cursor: pointer;
 }
